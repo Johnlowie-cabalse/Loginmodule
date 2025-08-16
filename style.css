@@ -1,0 +1,201 @@
+/* Reset & base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 20px;
+}
+
+/* Container */
+.container {
+    background: #fff;
+    width: 420px;
+    padding: 2.5rem 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(102, 126, 234, 0.5);
+    transition: box-shadow 0.3s ease;
+}
+.container:hover {
+    box-shadow: 0 15px 30px rgba(102, 126, 234, 0.8);
+}
+
+/* Form Title */
+.form-title {
+    font-size: 2rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #333;
+    letter-spacing: 1.2px;
+}
+
+/* Form */
+form {
+    margin: 0 1rem;
+}
+
+/* Input Group */
+.input-group {
+    position: relative;
+    margin-bottom: 1.8rem;
+}
+.input-group i {
+    position: absolute;
+    top: 50%;
+    left: 15px;
+    transform: translateY(-50%);
+    color: #9a9a9a;
+    font-size: 1.2rem;
+    transition: color 0.3s ease;
+}
+
+/* Input fields */
+input {
+    width: 100%;
+    padding: 12px 15px 12px 45px;
+    border-radius: 8px;
+    border: 1.5px solid #ddd;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    background: #fafafa;
+    color: #333;
+}
+input:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 8px rgba(102, 126, 234, 0.6);
+}
+input:focus + label,
+input:not(:placeholder-shown) + label {
+    top: -10px;
+    left: 40px;
+    font-size: 0.8rem;
+    color: #667eea;
+    background: #fff;
+    padding: 0 6px;
+    transition: all 0.3s ease;
+}
+
+/* Labels */
+label {
+    position: absolute;
+    top: 12px;
+    left: 45px;
+    font-size: 1rem;
+    color: #999;
+    pointer-events: none;
+    transition: all 0.3s ease;
+    user-select: none;
+}
+
+/* Submit Button */
+.btn {
+    width: 100%;
+    padding: 13px 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+    border-radius: 8px;
+    border: none;
+    background: #667eea;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.btn:hover {
+    background: #5a67d8;
+    transform: scale(1.05);
+}
+
+/* Or separator */
+.or {
+    text-align: center;
+    margin: 1.8rem 0 1rem 0;
+    font-weight: 600;
+    color: #666;
+    letter-spacing: 1.2px;
+}
+
+/* Social Icons */
+.icons {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+.icons i {
+    font-size: 2.1rem;
+    margin: 0 18px;
+    padding: 10px;
+    border-radius: 50%;
+    border: 2px solid #ddd;
+    color: #667eea;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    user-select: none;
+}
+.icons i:hover {
+    color: #fff;
+    background-color: #667eea;
+    border-color: #667eea;
+    transform: scale(1.2);
+}
+.icons i.fa-google:hover {
+    background-color: #db4437;
+    border-color: #db4437;
+    color: #fff;
+}
+.icons i.fa-facebook:hover {
+    background-color: #3b5998;
+    border-color: #3b5998;
+    color: #fff;
+}
+
+/* Links below forms */
+.links {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+    color: #666;
+    font-size: 1rem;
+    padding: 0 1rem;
+    user-select: none;
+}
+.links p {
+    margin: 0;
+    line-height: 2.2;
+}
+.links button {
+    background: none;
+    border: none;
+    color: #667eea;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+.links button:hover {
+    color: #4c51bf;
+    text-decoration: underline;
+}
+
+/* Recover Password Link */
+.recover {
+    text-align: right;
+    margin-bottom: 1.5rem;
+}
+.recover a {
+    color: #667eea;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.recover a:hover {
+    color: #4c51bf;
+    text-decoration: underline;
+}
